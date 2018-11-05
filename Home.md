@@ -6,4 +6,4 @@
 
 #### 2018
 
-- [November](meetings/telecon/2018 November.md)
+- [November](https://github.com/hiscom/business/wiki/2018-November)
