@@ -40,7 +40,6 @@ CHAH is starting to seriously think about the next stages of the AVH, particular
 ABRS is developing (with ALA) an expansion of the electronic Flora of Australia platform to enable it to deliver regional (not just taxonomic) shards, such as State/Territory Floras or regional/biome Floras (e.g. Flora of the Tropical Savannahs). Governance arrangements are in development, but will at least comprise an Advisory Group, and a Working Group. It is not yet clear what role HISCOM should have in this expansion, but perhaps contributing through the Working Group might be appropriate.
 
 * Tony Bean in Brisbane is experimenting with migrating Word documents into an Excel spreadsheet template that is suitable for upload into eFlora.
-* Niels is working with ASBS on a Bryophytes of Australia.
 * CNS (Darren Crayn) pushing forward with an eFlora project for northern Australia.
 
 ### HISPID 6 progress (Ben, Niels)
@@ -58,7 +57,7 @@ ABRS is developing (with ALA) an expansion of the electronic Flora of Australia 
 #### Audubon Core
 
 * Niels is on the maintenance group.
-* HISPID 6 already includes a number of terms from Audubon Core.
+* HISPID 6 already includes terms from Audubon Core that are relevant to herbarium images.
 
 * **RECOMMENDATION 3**: HISCOM to continue to advance the use of Audubon Core terms in national schemas.
 
