@@ -14,6 +14,8 @@
 ## Apologies
 
 - Gill Brown (Brisbane)
+- Alison Vaughan (Melbourne)
+- Anne Fuchs (Canberra)
 
 ## Minutes
 
