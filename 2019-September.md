@@ -14,8 +14,8 @@
 ## Apologies
 
 - Gill Brown (Brisbane)
-- Alison Vaughan (Melbourne)
 - Anne Fuchs (Canberra)
+- Alison Vaughan (Melbourne)
 
 ## Minutes
 
@@ -32,10 +32,9 @@ HISCOM discussed the AVH Review process and MAHC feedback.
 
 CHAH is starting to seriously think about the next stages of the AVH, particularly in view of the impending flood of specimen image data from a number of CHAH herbaria. This is to be discussed at the CHAH AGM in November and at the ASBS meeting in Wellington in late November.
 
-* **RECOMMENDATION 1**: Institutions should be scheduling in a migration to HISPID 6 / Darwin Core Text Archives as the method of delivery of specimen data to ALA.
-* **ACTION 1**: Ely to call a meeting to discuss any issues with this migration with Miles, including Niels and Ben. (Ely, Niels, Ben)
-* **ACTION 2**: Collectors database? How to proceed? Contribute to Bloodhound? Help research scientists get their details into Bloodhound?
-* **ACTION 3**: Image delivery item?
+* **RECOMMENDATION 1**: Institutions should be scheduling in a migration to HISPID 6 / Darwin Core Text Archives as the method of delivery of specimen data to ALA. This is in part because data from Australian herbaria are currently listed by GBIF under a single data provider called [MEL AVH data](https://www.gbif.org/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4). Once the transition is complete, each herbarium would provide data directly to ALA and also be listed in GBIF as a separate provider.
+* **ACTION 1**: Ely to call a meeting to discuss any issues with the migration from BioCASE to Darwin Core Text Archives with Miles, including Niels and Ben. (Ely, Niels, Ben)
+* **ACTION 2**: Collectors database? How to proceed? Contribute to [Bloodhound](https://bloodhound-tracker.net/)? Help research scientists get their details into Bloodhound? Identifiers for people are available in [ORCID](https://orcid.org) and [VIAF](https://viaf.org).
 
 ### Flora(s) of Australia
 
