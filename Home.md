@@ -2,6 +2,10 @@
 
 ## Meetings
 
+### Annual General Meetings
+
+- [2019](https://github.com/hiscom/business/wiki/AGM-2019)
+
 ### Teleconferences
 
 #### 2018
